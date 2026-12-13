@@ -1,8 +1,32 @@
 # SOONOS DJ Skills
 
-**Five free AI skills for DJs.** Bring a playlist, two cue points or a rough note from last night’s set. Leave with a running order, a transition to rehearse or a focused practice session.
+**12 free AI skills for DJs, including 7 for Rekordbox.** Bring a playlist, two cue points or a rough note from last night’s set. Leave with a running order, a transition to rehearse or a focused practice session.
 
-[Try the sample crate](examples/crate.csv) · [Download all five](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
+[Try the sample crate](examples/crate.csv) · [Download all 12](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
+
+[DJ essentials](#pick-a-skill) · [Rekordbox](#rekordbox) · [5 Producer skills](https://github.com/jdadahan/soonos-producer-skills)
+
+## Rekordbox
+
+Start with the [fictional Rekordbox crate](examples/rekordbox.csv). Try this with [Build a set](skills/rekordbox-build-set/SKILL.md).
+
+> Play 14 minutes from 120 to 122 BPM, rising in tempo. Use 5 minutes per track with 30-second blends. Check the keys and give me the IDs.
+
+Expect **11 → 12 → 13** at 0:00, 4:30 and 9:00. The keys move from 12A to 1A to 2A. Track 14 exceeds the tempo limit.
+
+| Skill | What it does |
+| --- | --- |
+| [Check a Rekordbox sync](skills/rekordbox-sync/SKILL.md) | Compare a Rekordbox export with a SOONOS snapshot or a second export to diagnose missing tracks and playlist drift. |
+| [Resurface forgotten tracks](skills/rekordbox-dig/SKILL.md) | Find overlooked Rekordbox tracks using play counts, dates and a reference track from the DJ’s collection. |
+| [Build a set from a Rekordbox crate](skills/rekordbox-build-set/SKILL.md) | Sequence a timed set using only supplied Rekordbox TrackIDs and prepare an ordered handoff for XML export. |
+| [Check harmonic transitions](skills/rekordbox-harmonic/SKILL.md) | Audit a Rekordbox playlist for key compatibility, tempo changes and possible bridge tracks. |
+| [Audit a Rekordbox collection](skills/rekordbox-clean/SKILL.md) | Review Rekordbox XML track identities, broken playlist references and missing metadata without editing the database. |
+| [Discover releases beyond your crate](skills/rekordbox-discovery/SKILL.md) | Find new releases related to a Rekordbox playlist and screen them against existing versions. |
+| [Prepare a Rekordbox XML playlist](skills/rekordbox-export/SKILL.md) | Create a separate XML playlist file locally from an original Rekordbox collection XML and ordered TrackIDs. |
+
+These workflows use exports. Sync compares snapshots. XML creation requires a local assistant with file tools and an original XML export. A CSV alone gives you an ordered list. Back up your library and verify the result in Rekordbox before a show. No live sync, automatic import or WhatsApp control is included.
+
+[Explore SOONOS Sync](https://soonos.life/download/sync?utm_source=github&utm_medium=referral&utm_campaign=rekordbox_skills&utm_content=readme) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=rekordbox_skills&utm_content=collection)
 
 ## Try one in a minute
 
