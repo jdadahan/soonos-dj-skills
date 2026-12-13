@@ -1,0 +1,29 @@
+name: Verify public skill installation
+on:
+  push:
+    branches: [qa/skills-cli-20261213]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      DISABLE_TELEMETRY: "1"
+      DO_NOT_TRACK: "1"
+    steps:
+      - name: Check both public catalogs from clean projects
+        shell: bash
+        run: |
+          set -eu
+          for pack in dj producer; do
+            mkdir "$pack"
+            (
+              cd "$pack"
+              npx --yes skills@1.10.1 add "jdadahan/soonos-$pack-skills" --agent codex --yes
+              expected=12
+              if [ "$pack" = producer ]; then expected=5; fi
+              count=$(find -L .agents/skills -name SKILL.md -type f | wc -l)
+              echo "$pack $count/$expected"
+              test "$count" = "$expected"
+            )
+          done
