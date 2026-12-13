@@ -55,6 +55,10 @@ An explicit request lets the skill read the relevant account data. Otherwise it 
 
 Already installed an earlier copy? Replace your local skill folders with the updated ones after backing up edits. Pasting instructions alone cannot enable MCP in a client without tool support.
 
+## Producing your own edits?
+
+Try [SOONOS Producer Skills](https://github.com/jdadahan/soonos-producer-skills) to shape a groove, fit kick and bass, write chords, arrange a club edit and compare two bounces. Start with the [free 125 BPM session](https://github.com/jdadahan/soonos-producer-skills/blob/main/examples/night-shift.md).
+
 ## From rehearsal to a recorded set
 
 [Explore mix analysis on SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_mix) or [connect an existing SOONOS account to your assistant](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_connect). Try comparing your original handover plan with the recorded mix.
