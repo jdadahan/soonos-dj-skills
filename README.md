@@ -2,9 +2,9 @@
 
 **12 free AI skills for DJs, including 7 for Rekordbox.** Bring a playlist, two cue points or a rough note from last night’s set. Leave with a running order, a transition to rehearse or a focused practice session.
 
-[Try the sample crate](https://github.com/jdadahan/soonos-dj-skills/blob/main/examples/crate.csv) · [Download all 12](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
+[Try the sample crate](https://github.com/jdadahan/soonos-dj-skills/blob/main/examples/crate.csv) · [Download all 12](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/claude-directory.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
 
-[DJ essentials](#pick-a-skill) · [Rekordbox](#rekordbox) · [5 Producer skills](https://github.com/jdadahan/soonos-producer-skills)
+[DJ essentials](#pick-a-skill) · [Rekordbox](#rekordbox)
 
 ## Rekordbox
 
@@ -26,7 +26,7 @@ Expect **11 → 12 → 13** at 0:00, 4:30 and 9:00. The keys move from 12A to 1A
 
 These workflows use exports. Sync compares snapshots. XML creation requires a local assistant with file tools and an original XML export. A CSV alone gives you an ordered list. Back up your library and verify the result in Rekordbox before a show. No live sync, automatic import or WhatsApp control is included.
 
-[Explore SOONOS Sync](https://soonos.life/download/sync?utm_source=github&utm_medium=referral&utm_campaign=rekordbox_skills&utm_content=readme) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=rekordbox_skills&utm_content=collection)
+
 
 ## Try one in a minute
 
@@ -55,38 +55,10 @@ Four cuts give 22 minutes. Three overlaps remove two minutes. **Handover at 20:0
 | [Turn notes into drills](skills/dj-mix-review/SKILL.md) | Timestamped listening notes | Practice plan and retest |
 | [Find the missing track](skills/dj-digging/SKILL.md) | Two musical anchors | Search terms and audition grid |
 
-## Install only what you need
+## Data and permissions
 
-Download and unzip the collection. Copy the desired folder from `skills/`, including its `SKILL.md`, to one of these locations. Keep any existing customizations safe.
+These 12 Markdown guides work with material you supply in Claude. No SOONOS account is needed. The bundle contains no server, scripts, hooks or telemetry. It does not retrieve account history. For personalized advice, supply a short redacted excerpt of your own listening notes or preferences. Do not paste credentials, private paths or personal identifiers.
 
-- **Claude Code** uses `~/.claude/skills/`. Try `/dj-transition-coach` with two cue points.
-- **Codex** uses `~/.agents/skills/`. Try `$dj-mix-review` with timestamped notes.
-- **Other chats** can use the instructions directly. Paste the Markdown and your brief in the same conversation.
+For Rekordbox export, a local assistant can create a separate XML file only when requested. Keep the original collection private and verify the new file in a backup library. No guide can hear an audio recording from metadata or directly control your decks.
 
-No SOONOS account, API key or MCP connection is required. Your AI provider’s own terms and usage limits apply. Remove local paths and personal data before pasting exports. These Markdown files contain no executable scripts or analytics. Links to SOONOS include campaign tags. The skills cannot hear a recording from a tracklist.
-
-## Personalize a session with SOONOS
-
-Each skill works on its own. If you want feedback based on saved history, [connect SOONOS](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_personalize) in a client that supports MCP, then ask one of these questions.
-
-- **[dj-set-planner](skills/dj-set-planner/SKILL.md)** — Use my SOONOS profile to pick the opener from these tracks.
-- **[dj-transition-coach](skills/dj-transition-coach/SKILL.md)** — Use my SOONOS history to pick one transition drill.
-- **[dj-crate-cleanup](skills/dj-crate-cleanup/SKILL.md)** — Use my SOONOS profile to shortlist tracks from this export after the duplicate check.
-- **[dj-mix-review](skills/dj-mix-review/SKILL.md)** — Use my latest SOONOS mix report to build a 15-minute practice session.
-- **[dj-digging](skills/dj-digging/SKILL.md)** — Use my SOONOS DJ Signature to suggest three searches for a bridge track.
-
-An explicit request lets the skill read the relevant account data. Otherwise it asks before using SOONOS. Your assistant receives the requested information. The instructions restrict use to selected read operations. Actual permissions are enforced by your client and server. Use a standard DJ account. You can always say “use only what I pasted” or work without a connector.
-
-Already installed an earlier copy? Replace your local skill folders with the updated ones after backing up edits. Pasting instructions alone cannot enable MCP in a client without tool support.
-
-## Producing your own edits?
-
-Try [SOONOS Producer Skills](https://github.com/jdadahan/soonos-producer-skills) to shape a groove, fit kick and bass, write chords, arrange a club edit and compare two bounces. Start with the [free 125 BPM session](https://github.com/jdadahan/soonos-producer-skills/blob/main/examples/night-shift.md).
-
-## From rehearsal to a recorded set
-
-[Explore mix analysis on SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_mix) or [connect an existing SOONOS account to your assistant](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_connect). Try comparing your original handover plan with the recorded mix.
-
-If a skill misses something, [open an issue](https://github.com/jdadahan/soonos-dj-skills/issues/new) with a fictional input and the output you expected. Keep unreleased tracks and personal details private.
-
-[Usage rights](LICENSE.md) · Made by SOONOS
+[Report a problem with fictional data](https://github.com/jdadahan/soonos-dj-skills/issues/new) · [Usage rights](LICENSE.md) · Made by SOONOS
