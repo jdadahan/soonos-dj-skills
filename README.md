@@ -1,2 +1,50 @@
-# soonos-dj-skills
-Free DJ skills for Claude Code, Codex and AI chat. Plan a set, map transitions, organize a Rekordbox crate and turn mix notes into practice drills. By SOONOS.
+# SOONOS DJ Skills
+
+**Five free AI skills for DJs.** Bring a playlist, two cue points or a rough note from last night’s set. Leave with a running order, a transition to rehearse or a focused practice session.
+
+[Try the sample crate](examples/crate.csv) · [Download all five](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
+
+## Try one in a minute
+
+Open [Build a timed set](skills/dj-set-planner/SKILL.md). Copy the instructions into your AI chat, paste the [fictional crate](examples/crate.csv) and ask this question.
+
+> I’m opening for 20 minutes. Keep energy below 4/5 and use four different titles. Play each for 5:30 with 40-second blends. Give me a handover track and tell me what to skip.
+
+A possible booth sheet looks like this.
+
+| Start | Track | Why here |
+| --- | --- | --- |
+| 00:00 | North — Tide (Extended) | Start on percussion. |
+| 04:50 | Iris — Glass (Dub) | Bring in the rolling bass. |
+| 09:40 | Cove — Shade (Club) | Give the vocal space in the middle. |
+| 14:30 | Mica — Air (Instrumental) | Leave a drum exit for the next DJ. |
+
+Four cuts give 22 minutes. Three overlaps remove two minutes. **Handover at 20:00.** Skip the duplicate and the radio edit. Save Flare for a different slot because it exceeds the energy ceiling.
+
+## Pick a skill
+
+| Skill | Bring | Take away |
+| --- | --- | --- |
+| [Build a timed set](skills/dj-set-planner/SKILL.md) | Tracks and slot length | Timed order and early exit |
+| [Fix a transition](skills/dj-transition-coach/SKILL.md) | Two phrases and tempo | Bass swap and fallback |
+| [Clean a Rekordbox crate](skills/dj-crate-cleanup/SKILL.md) | A Rekordbox text export | Duplicate review list |
+| [Turn notes into drills](skills/dj-mix-review/SKILL.md) | Timestamped listening notes | Practice plan and retest |
+| [Find the missing track](skills/dj-digging/SKILL.md) | Two musical anchors | Search terms and audition grid |
+
+## Install only what you need
+
+Download and unzip the collection. Copy the desired folder from `skills/`, including its `SKILL.md`, to one of these locations. Keep any existing customizations safe.
+
+- **Claude Code** uses `~/.claude/skills/`. Try `/dj-transition-coach` with two cue points.
+- **Codex** uses `~/.agents/skills/`. Try `$dj-mix-review` with timestamped notes.
+- **Other chats** can use the instructions directly. Paste the Markdown and your brief in the same conversation.
+
+No SOONOS account, API key or MCP connection is required. Your AI provider’s own terms and usage limits apply. Remove local paths and personal data before pasting exports. These Markdown files contain no executable scripts or analytics. Links to SOONOS include campaign tags. The skills cannot hear a recording from a tracklist.
+
+## From rehearsal to a recorded set
+
+[Explore mix analysis on SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_mix) or [connect an existing SOONOS account to your assistant](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_connect). Try comparing your original handover plan with the recorded mix.
+
+If a skill misses something, [open an issue](https://github.com/jdadahan/soonos-dj-skills/issues/new) with a fictional input and the output you expected. Keep unreleased tracks and personal details private.
+
+[Usage rights](LICENSE.md) · Made by SOONOS
