@@ -4,7 +4,7 @@
 
 [Try the sample crate](examples/crate.csv) · [Download all 12](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
 
-[DJ essentials](#pick-a-skill) · [Rekordbox](#rekordbox) · [5 Producer skills](https://github.com/jdadahan/soonos-producer-skills)
+[Install with the CLI](#install-with-the-cli) · [DJ essentials](#pick-a-skill) · [Rekordbox](#rekordbox) · [5 Producer skills](https://github.com/jdadahan/soonos-producer-skills)
 
 ## Rekordbox
 
@@ -54,6 +54,22 @@ Four cuts give 22 minutes. Three overlaps remove two minutes. **Handover at 20:0
 | [Clean a Rekordbox crate](skills/dj-crate-cleanup/SKILL.md) | A Rekordbox text export | Duplicate review list |
 | [Turn notes into drills](skills/dj-mix-review/SKILL.md) | Timestamped listening notes | Practice plan and retest |
 | [Find the missing track](skills/dj-digging/SKILL.md) | Two musical anchors | Search terms and audition grid |
+
+## Install with the CLI
+
+With Node.js and Git installed, open your project folder. Review the instructions and back up any custom versions first.
+
+```sh
+npx skills@1.10.1 add jdadahan/soonos-dj-skills
+```
+
+Choose your skills and assistant when prompted. To install all 12 in a fresh Codex project without prompts, use the [tested command](https://github.com/jdadahan/soonos-dj-skills/actions/runs/49077980269).
+
+```sh
+npx --yes skills@1.10.1 add jdadahan/soonos-dj-skills --agent codex --yes
+```
+
+Prefer to skip the terminal? [Download the ZIP](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) or paste a single guide into your chat.
 
 ## Install only what you need
 
