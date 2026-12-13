@@ -1,0 +1,11 @@
+{
+  "name": "soonos-dj-skills",
+  "description": "Plan timed DJ sets, practice transitions, review Rekordbox lists, design drills and search for bridge tracks.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SOONOS"
+  },
+  "homepage": "https://soonos.life",
+  "repository": "https://github.com/jdadahan/soonos-dj-skills",
+  "license": "CC-BY-4.0"
+}
