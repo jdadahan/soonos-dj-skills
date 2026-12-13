@@ -2,11 +2,11 @@
 
 **Five free AI skills for DJs.** Bring a playlist, two cue points or a rough note from last night’s set. Leave with a running order, a transition to rehearse or a focused practice session.
 
-[Try the sample crate](examples/crate.csv) · [Download all five](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
+[Try the sample crate](https://github.com/jdadahan/soonos-dj-skills/blob/main/examples/crate.csv) · [Download all five](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
 
 ## Try one in a minute
 
-Open [Build a timed set](skills/dj-set-planner/SKILL.md). Copy the instructions into your AI chat, paste the [fictional crate](examples/crate.csv) and ask this question.
+Open [Build a timed set](skills/dj-set-planner/SKILL.md). Copy the instructions into your AI chat, paste the [fictional crate](https://github.com/jdadahan/soonos-dj-skills/blob/main/examples/crate.csv) and ask this question.
 
 > I’m opening for 20 minutes. Keep energy below 4/5 and use four different titles. Play each for 5:30 with 40-second blends. Give me a handover track and tell me what to skip.
 
