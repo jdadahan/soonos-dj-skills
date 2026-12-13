@@ -41,6 +41,20 @@ Download and unzip the collection. Copy the desired folder from `skills/`, inclu
 
 No SOONOS account, API key or MCP connection is required. Your AI provider’s own terms and usage limits apply. Remove local paths and personal data before pasting exports. These Markdown files contain no executable scripts or analytics. Links to SOONOS include campaign tags. The skills cannot hear a recording from a tracklist.
 
+## Personalize a session with SOONOS
+
+Each skill works on its own. If you want feedback based on saved history, [connect SOONOS](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_personalize) in a client that supports MCP, then ask one of these questions.
+
+- **[dj-set-planner](skills/dj-set-planner/SKILL.md)** — Use my SOONOS profile to pick the opener from these tracks.
+- **[dj-transition-coach](skills/dj-transition-coach/SKILL.md)** — Use my SOONOS history to pick one transition drill.
+- **[dj-crate-cleanup](skills/dj-crate-cleanup/SKILL.md)** — Use my SOONOS profile to shortlist tracks from this export after the duplicate check.
+- **[dj-mix-review](skills/dj-mix-review/SKILL.md)** — Use my latest SOONOS mix report to build a 15-minute practice session.
+- **[dj-digging](skills/dj-digging/SKILL.md)** — Use my SOONOS DJ Signature to suggest three searches for a bridge track.
+
+An explicit request lets the skill read the relevant account data. Otherwise it asks before using SOONOS. Your assistant receives the requested information. The instructions restrict use to selected read operations. Actual permissions are enforced by your client and server. Use a standard DJ account. You can always say “use only what I pasted” or work without a connector.
+
+Already installed an earlier copy? Replace your local skill folders with the updated ones after backing up edits. Pasting instructions alone cannot enable MCP in a client without tool support.
+
 ## From rehearsal to a recorded set
 
 [Explore mix analysis on SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_mix) or [connect an existing SOONOS account to your assistant](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_connect). Try comparing your original handover plan with the recorded mix.
