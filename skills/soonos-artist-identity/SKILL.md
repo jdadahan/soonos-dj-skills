@@ -1,6 +1,6 @@
 ---
 name: soonos-artist-identity
-description: "Understand your SOONOS DJ Signature, artistic identity, influences and evolution; turn evidence-backed observations into concrete creative next steps. Free skill; authenticated SOONOS account required for personalized use."
+description: "Understand your SOONOS DJ Signature, artistic identity, influences and evolution; turn evidence-backed observations into concrete creative next steps. Free skill; free SOONOS account and authenticated connector required for personalized use."
 ---
 
 # SOONOS Artist Identity
@@ -9,7 +9,7 @@ Build an evidence-backed artistic identity that can travel with the DJ across co
 
 ## Account and access
 
-This skill is free to install. A SOONOS account and an authenticated, compatible SOONOS connector are required for its personalized Brain/Identity workflow. A pasted skill does not install a connector or grant access.
+This skill is free to install. A SOONOS account (you can create one for free) and an authenticated, compatible SOONOS connector are required for its personalized Brain/Identity workflow. A pasted skill does not install a connector or grant access.
 
 - Respond in the DJ's language. An explicit request to use their SOONOS account authorizes the relevant read for that request; otherwise ask once before accessing it.
 - Discover the available SOONOS MCP tools by their documented names (client namespace prefixes are allowed). If the connector is absent or authentication is expired, offer [Connect SOONOS](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=soonos-artist-identity_connect) once. Let the user sign up or authenticate on SOONOS. Never request passwords, tokens or API keys in chat or open the link automatically.

@@ -8,7 +8,7 @@
 
 ## Your Musical Brain. Everywhere.
 
-Connect your Musical Brain, not your apps. These two free-to-install skills are designed to use your existing SOONOS musical context in a compatible AI client. A SOONOS account and authenticated connector are required for personalized use.
+Connect your Musical Brain, not your apps. These two free-to-install skills are designed to use your existing SOONOS musical context in a compatible AI client. A SOONOS account (you can create one for free) and authenticated connector are required for personalized use.
 
 | Skill | What it does |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 name: soonos-musical-brain
-description: "Connect your SOONOS musical context to a compatible AI assistant for evidence-based musical direction, discovery briefs and set preparation. Free skill; authenticated SOONOS account required for personalized use."
+description: "Connect your SOONOS musical context to a compatible AI assistant for evidence-based musical direction, discovery briefs and set preparation. Free skill; free SOONOS account and authenticated connector required for personalized use."
 ---
 
 # SOONOS Musical Brain
@@ -9,7 +9,7 @@ Connect your Musical Brain, not your apps. Use SOONOS as the source of truth for
 
 ## Account and access
 
-This skill is free to install. A SOONOS account and an authenticated, compatible SOONOS connector are required for its personalized Brain/Identity workflow. A pasted skill does not install a connector or grant access.
+This skill is free to install. A SOONOS account (you can create one for free) and an authenticated, compatible SOONOS connector are required for its personalized Brain/Identity workflow. A pasted skill does not install a connector or grant access.
 
 - Respond in the DJ's language. An explicit request to use their SOONOS account authorizes the relevant read for that request; otherwise ask once before accessing it.
 - Discover the available SOONOS MCP tools by their documented names (client namespace prefixes are allowed). If the connector is absent or authentication is expired, offer [Connect SOONOS](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=soonos-musical-brain_connect) once. Let the user sign up or authenticate on SOONOS. Never request passwords, tokens or API keys in chat or open the link automatically.
