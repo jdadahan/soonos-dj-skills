@@ -1,10 +1,21 @@
 # SOONOS DJ Skills
 
-**12 free AI skills for DJs, including 7 for Rekordbox.** Bring a playlist, two cue points or a rough note from last night’s set. Leave with a running order, a transition to rehearse or a focused practice session.
+**14 free AI skills for DJs, including 7 for Rekordbox and 2 connected SOONOS skills.** Bring a playlist, two cue points or a rough note from last night’s set. Leave with a running order, a transition to rehearse or a focused practice session.
 
-[Try the sample crate](examples/crate.csv) · [Download all 12](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
+[Try the sample crate](examples/crate.csv) · [Download all 14](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) · [Explore SOONOS](https://soonos.life/?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_top)
 
-[Install with the CLI](#install-with-the-cli) · [DJ essentials](#pick-a-skill) · [Rekordbox](#rekordbox) · [5 Producer skills](https://github.com/jdadahan/soonos-producer-skills)
+[Install with the CLI](#install-with-the-cli) · [Musical Brain & Artist Identity](#your-musical-brain-everywhere) · [DJ essentials](#pick-a-skill) · [Rekordbox](#rekordbox) · [5 Producer skills](https://github.com/jdadahan/soonos-producer-skills)
+
+## Your Musical Brain. Everywhere.
+
+Connect your Musical Brain, not your apps. These two free-to-install skills are designed to use your existing SOONOS musical context in a compatible AI client. A SOONOS account and authenticated connector are required for personalized use.
+
+| Skill | What it does |
+| --- | --- |
+| [SOONOS Musical Brain](skills/soonos-musical-brain/SKILL.md) | Use your available DJ profile and musical context to guide discovery briefs and set preparation. |
+| [SOONOS Artist Identity](skills/soonos-artist-identity/SKILL.md) | Use your evidence-backed DJ Signature and progression to articulate your sound and choose artistic experiments. |
+
+[Create or connect your SOONOS account](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=musical_brain_identity) in a compatible client. Each personalized operation is limited to documented, authorized read tools. This release does not include live catalogue search, library synchronization or automatic profile publishing.
 
 ## Rekordbox
 
@@ -63,7 +74,7 @@ With Node.js and Git installed, open your project folder. Review the instruction
 npx skills@1.10.1 add jdadahan/soonos-dj-skills
 ```
 
-Choose your skills and assistant when prompted. To install all 12 in a fresh Codex project without prompts, use the [tested command](https://github.com/jdadahan/soonos-dj-skills/actions/runs/49077980269).
+Choose your skills and assistant when prompted. To install the collection in a fresh Codex project without prompts, use the [previously tested command (12-skill release)](https://github.com/jdadahan/soonos-dj-skills/actions/runs/49077980269).
 
 ```sh
 npx --yes skills@1.10.1 add jdadahan/soonos-dj-skills --agent codex --yes
@@ -79,11 +90,11 @@ Download and unzip the collection. Copy the desired folder from `skills/`, inclu
 - **Codex** uses `~/.agents/skills/`. Try `$dj-mix-review` with timestamped notes.
 - **Other chats** can use the instructions directly. Paste the Markdown and your brief in the same conversation.
 
-No SOONOS account, API key or MCP connection is required. Your AI provider’s own terms and usage limits apply. Remove local paths and personal data before pasting exports. These Markdown files contain no executable scripts or analytics. Links to SOONOS include campaign tags. The skills cannot hear a recording from a tracklist.
+The original 12 standalone skills require no SOONOS account, API key or MCP connection. The two connected skills require an authenticated SOONOS account for personalized use. Your AI provider’s own terms and usage limits apply. Remove local paths and personal data before pasting exports. These Markdown files contain no executable scripts or analytics. Links to SOONOS include campaign tags. The skills cannot hear a recording from a tracklist.
 
 ## Personalize a session with SOONOS
 
-Each skill works on its own. If you want feedback based on saved history, [connect SOONOS](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_personalize) in a client that supports MCP, then ask one of these questions.
+The original 12 skills work on their own. The two connected skills require the account connection for their personalized workflows. If you want feedback based on saved history, [connect SOONOS](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=readme_personalize) in a client that supports MCP, then ask one of these questions.
 
 - **[dj-set-planner](skills/dj-set-planner/SKILL.md)** — Use my SOONOS profile to pick the opener from these tracks.
 - **[dj-transition-coach](skills/dj-transition-coach/SKILL.md)** — Use my SOONOS history to pick one transition drill.
