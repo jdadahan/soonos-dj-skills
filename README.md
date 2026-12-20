@@ -6,6 +6,16 @@
 
 [Install with the CLI](#install-with-the-cli) · [Musical Brain & Artist Identity](#your-musical-brain-everywhere) · [DJ essentials](#pick-a-skill) · [Rekordbox](#rekordbox) · [5 Producer skills](https://github.com/jdadahan/soonos-producer-skills)
 
+## Three things to try today
+
+| Workflow | Example input | What you get |
+| --- | --- | --- |
+| **Plan a DJ warm-up** | [7-row fictional crate](examples/crate.csv) | A 20-minute booth sheet with a timed handover |
+| **Build a Rekordbox set** | [4-row Rekordbox export](examples/rekordbox.csv) | Three ordered TrackIDs, tempo and key checks |
+| **Rehearse a transition** | [Transition coach](skills/dj-transition-coach/SKILL.md) with two cue points and BPM | A phrase-aware rehearsal and fallback plan |
+
+No account is needed for these three standalone examples. The assistant works with supplied metadata; it does not hear the tracks or control the decks.
+
 ## Your Musical Brain. Everywhere.
 
 Connect your Musical Brain, not your apps. These two free-to-install skills are designed to use your existing SOONOS musical context in a compatible AI client. A SOONOS account (you can create one for free) and authenticated connector are required for personalized use.
@@ -116,4 +126,6 @@ Try [SOONOS Producer Skills](https://github.com/jdadahan/soonos-producer-skills)
 
 If a skill misses something, [open an issue](https://github.com/jdadahan/soonos-dj-skills/issues/new) with a fictional input and the output you expected. Keep unreleased tracks and personal details private.
 
-[Usage rights](LICENSE.md) · Made by SOONOS
+If these skills help your workflow, [star this repository on GitHub](https://github.com/jdadahan/soonos-dj-skills) to bookmark it for future updates. Share feedback or a fictional example through [GitHub Issues](https://github.com/jdadahan/soonos-dj-skills/issues).
+
+[CC BY 4.0](LICENSE.md) · Made by SOONOS
