@@ -25,7 +25,7 @@ Connect your Musical Brain, not your apps. These two free-to-install skills are 
 | [SOONOS Musical Brain](skills/soonos-musical-brain/SKILL.md) | Use your available DJ profile and musical context to guide discovery briefs and set preparation. |
 | [SOONOS Artist Identity](skills/soonos-artist-identity/SKILL.md) | Use your evidence-backed DJ Signature and progression to articulate your sound and choose artistic experiments. |
 
-[Create or connect your SOONOS account](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=musical_brain_identity) in a compatible client. Each personalized operation is limited to documented, authorized read tools. This release does not include live catalogue search, library synchronization or automatic profile publishing.
+[Create or connect your SOONOS account](https://soonos.life/connect-ai?utm_source=github&utm_medium=referral&utm_campaign=dj_skills&utm_content=musical_brain_identity) in a compatible client. Each personalized operation is limited to documented, authorized read tools. With no connector, no authorization or expired authentication, the skill stops the personalized workflow and can offer clearly labeled generic guidance from details you provide. The connection link is offered at most once; an empty authenticated result or a service/plan error is not automatically a login problem. This release does not include live catalogue search, library synchronization or automatic profile publishing.
 
 ## Rekordbox
 
@@ -84,11 +84,13 @@ With Node.js and Git installed, open your project folder. Review the instruction
 npx skills@1.10.1 add jdadahan/soonos-dj-skills
 ```
 
-Choose your skills and assistant when prompted. To install the collection in a fresh Codex project without prompts, use the [previously tested command (12-skill release)](https://github.com/jdadahan/soonos-dj-skills/actions/runs/49077980269).
+Choose your skills and assistant when prompted. To install the collection in a fresh Codex project without prompts, use the command below. The [historical successful CLI check (12-skill release, December 13, 2026)](https://github.com/jdadahan/soonos-dj-skills/actions/runs/49077980269) predates the two connected skills and does not validate the current 14-skill CLI installation.
 
 ```sh
 npx --yes skills@1.10.1 add jdadahan/soonos-dj-skills --agent codex --yes
 ```
+
+After installation, confirm that all 14 skill folders are present (for example, from the project root in Codex: `find -L .agents/skills -name SKILL.md -type f | wc -l` in a clean project). This release includes an offline catalog and manual-copy smoke test: `python -m unittest discover -s tests -v`. It checks the 14 skill names, metadata, local ZIP round-trip, manual installation layout and sample data; it does not run the npm installer, an AI assistant or a live MCP integration.
 
 Prefer to skip the terminal? [Download the ZIP](https://github.com/jdadahan/soonos-dj-skills/archive/refs/heads/main.zip) or paste a single guide into your chat.
 
